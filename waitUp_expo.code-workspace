@@ -1,0 +1,12 @@
+{
+  "folders": [
+    { "path": "app", "name": "WaitUp App (Expo)" },
+    { "path": "backend", "name": "WaitUp Backend (Spring)" },
+    { "path": "web", "name": "WaitUp Web (Next.js)" }
+  ],
+  "settings": {
+    "typescript.tsserver.exclude": ["**/node_modules/**"],
+    "search.exclude": { "**/node_modules": true },
+    "files.watcherExclude": { "**/node_modules/**": true }
+  }
+}

@@ -1,0 +1,6 @@
+# 로컬 개발용 (필요시 ddl-auto: update 로 스키마 자동 반영)
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true

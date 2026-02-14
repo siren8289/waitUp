@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Create app (1) - 별도 프로젝트 폴더 제외
+Create app (1)/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+
+# Next.js
+.next/
+out/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
